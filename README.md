@@ -43,5 +43,4 @@ Binaries are unsigned, so Windows SmartScreen warns on first run
 
 ---
 
-Â© 2026 BrailStudio. All rights reserved. No part of the application may be
-redistributed or reused without permission.
+Â© 2026 BrailStudio. The application source is not published in this repository.
