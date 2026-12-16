@@ -1,5 +1,8 @@
 # WebDynamite
 
+[![Website](https://img.shields.io/badge/GitHub-Visit%20The%20Website%20Now-181717?style=for-the-badge&logo=github)](https://Webd.zogmc.dpdns.org)
+
+
 **Self-hosted website and server management for Windows.**
 
 This repository holds **downloads only**. The application source is private and
