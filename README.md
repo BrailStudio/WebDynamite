@@ -11,7 +11,7 @@
   </a>
 </p>
 
-<p>
+<p align="center">
 ## Self-hosted website and server management for Windows.
 </p>
 
