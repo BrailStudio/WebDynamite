@@ -1,6 +1,6 @@
 # WebDynamite
 
-[![Website](https://img.shields.io/badge/Website-Visit%20The%20Website%20Now-181717?style=for-the-badge&logo=128x128@2x.png)](https://Webd.zogmc.dpdns.org)
+[![Website](https://img.shields.io/badge/Website-Visit%20The%20Website%20Now-181717?style=for-the-badge&logo=)](https://Webd.zogmc.dpdns.org)
 
 
 **Self-hosted website and server management for Windows.**
