@@ -1,4 +1,8 @@
-# WebDynamite
+<div align="center">
+  <img src="128x128@2x.png" width="160" alt="WebDynamite Logo" />
+
+  <h1>WebDynamite</h1>
+</div>
 
 <p align="left">
   <a href="https://Webd.zogmc.dpdns.org">
