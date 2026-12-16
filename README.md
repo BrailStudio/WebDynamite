@@ -2,8 +2,8 @@
 
 <p align="center">
   <a href="https://Webd.zogmc.dpdns.org">
-    <img src="blob:https://github.com/f680bc24-ba3d-4fbe-8835-e52bc7959973" height="28" alt="Brail Studio Logo">
-    <img src="https://img.shields.io/badge/Visit%20The%20Website%20Now-111111?style=for-the-badge&labelColor=555555" alt="Visit The Website Now">
+    <img src="https://raw.githubusercontent.com/BrailStudio/WebDynamite/main/32x32.png" height="32" alt="Brail Studio Logo">
+    <img src="https://img.shields.io/badge/VISIT%20WEBSITE%20NOW-111111?style=for-the-badge&labelColor=555555" alt="Visit Website">
   </a>
 </p>
 
