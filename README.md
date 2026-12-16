@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://Webd.zogmc.dpdns.org">
-    <img src="blob:https://github.com/f680bc24-ba3d-4fbe-8835-e52bc7959973" height="28" alt="32x32.png">
+    <img src="blob:https://github.com/f680bc24-ba3d-4fbe-8835-e52bc7959973" height="28" alt="Brail Studio Logo">
     <img src="https://img.shields.io/badge/Visit%20The%20Website%20Now-111111?style=for-the-badge&labelColor=555555" alt="Visit The Website Now">
   </a>
 </p>
