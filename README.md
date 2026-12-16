@@ -10,9 +10,9 @@
     <img src="https://img.shields.io/badge/Website-Visit%20The%20Website%20ow-111111?style=for-the-badge&labelColor=555555" alt="Visit The Website Now">
   </a>
 </p>
-
+<p>
 ## Self-hosted website and server management for Windows.
-
+</p>
 This repository holds **downloads only**. The application source is private and
 lives in a separate repository; no source code is published here.
 
