@@ -5,9 +5,6 @@
 </a>
 <img src="./32x32.webp" width="32" height="32" align="center" />
 
-[![Website](https://img.shields.io/badge/Website-Visit%20The%20Website%20Now-181717?style=for-the-badge&logo=)](https://Webd.zogmc.dpdns.org)
-
-
 **Self-hosted website and server management for Windows.**
 
 This repository holds **downloads only**. The application source is private and
