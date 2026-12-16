@@ -4,7 +4,7 @@
   <h1>WebDynamite</h1>
 </div>
 
-<p align="left">
+<p align="center">
   <a href="https://Webd.zogmc.dpdns.org">
     <img src="https://raw.githubusercontent.com/BrailStudio/WebDynamite/main/32x32.png" height="32" alt="Brail Studio Logo">
     <img src="https://img.shields.io/badge/Website-Visit%20The%20Website%20ow-111111?style=for-the-badge&labelColor=555555" alt="Visit The Website Now">
