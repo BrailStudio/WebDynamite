@@ -1,9 +1,11 @@
 # WebDynamite
 
-<a href="https://Webd.zogmc.dpdns.org">
-  <img src="https://img.shields.io/badge/Website-Visit%20The%20Website%20Now-181717?style=for-the-badge" />
-</a>
-<img src="./32x32.png" width="32" height="32" align="center" />
+<p align="center">
+  <a href="https://Webd.zogmc.dpdns.org">
+    <img src="blob:https://github.com/f680bc24-ba3d-4fbe-8835-e52bc7959973" height="28" alt="Brail Studio Logo">
+    <img src="https://img.shields.io/badge/Visit%20The%20Website%20Now-111111?style=for-the-badge&labelColor=555555" alt="Visit The Website Now">
+  </a>
+</p>
 
 **Self-hosted website and server management for Windows.**
 
