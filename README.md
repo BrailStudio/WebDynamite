@@ -11,10 +11,8 @@
   </a>
 </p>
 
-<p align="center">
-  
-Self-hosted website and server management for Windows.
-
+<p align="center">  
+## Self-hosted website and server management for Windows.
 </p>
 
 This repository holds **downloads only**. The application source is private and
