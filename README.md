@@ -1,8 +1,5 @@
 # WebDynamite
 
-[![New Repository](https://img.shields.io/badge/GitHub-Visit%20New%20Repository-181717?style=for-the-badge&logo=github)](https://github.com/BrailStudio/WebDynamite)
-
-
 <a href="https://Webd.zogmc.dpdns.org">
   <img src="https://img.shields.io/badge/Website-Visit%20The%20Website%20Now-181717?style=for-the-badge" />
 </a>
