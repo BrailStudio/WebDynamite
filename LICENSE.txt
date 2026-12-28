@@ -1,0 +1,19 @@
+All Rights Reserved
+
+Copyright (c) 2026 BrailStudio. All rights reserved.
+
+This software, including its source code, documentation, and associated files
+(the "Software"), is proprietary and confidential to BrailStudio. No license or
+other rights are granted except by a separate written agreement with
+BrailStudio.
+
+Without the prior written permission of BrailStudio, you may not copy, modify,
+merge, publish, distribute, sublicense, sell, or otherwise use the Software, in
+whole or in part, except as expressly permitted by such agreement.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL
+BRAILSTUDIO BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
+ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
